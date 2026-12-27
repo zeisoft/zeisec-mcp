@@ -1,5 +1,7 @@
 # Zeisec Security Audit MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zeisoft-zeisec-mcp-12dbae58/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zeisoft-zeisec-mcp-12dbae58)
+
 Free outside checks of a domain for AI assistants: can strangers send email in its name, which security settings does its website use, what software does it show, which registered names look like it, and when do the domain and its certificate run out. Answers come in plain English, with the records behind them.
 
 The server is hosted. Connect your client to:
