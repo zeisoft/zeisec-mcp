@@ -1,0 +1,16 @@
+{
+  "name": "zeisec-mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge to the Zeisec security check MCP server at https://zeisec.com/mcp",
+  "license": "MIT",
+  "author": "Zeisoft",
+  "homepage": "https://zeisec.com/developers/",
+  "repository": { "type": "git", "url": "git+https://github.com/zeisoft/zeisec-mcp.git" },
+  "mcpName": "com.zeisec/security-audit",
+  "type": "module",
+  "bin": { "zeisec-mcp": "dist/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "@types/node": "^26.6.10", "typescript": "^7.0.2" }
+}
