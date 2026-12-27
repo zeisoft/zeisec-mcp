@@ -1,6 +1,6 @@
 {
   "name": "zeisec-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Stdio bridge to the Zeisec security check MCP server at https://zeisec.com/mcp",
   "license": "MIT",
   "author": "Zeisoft",

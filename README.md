@@ -1,6 +1,6 @@
 # Zeisec Security Audit MCP server
 
-Free outside checks of a domain for AI assistants: can strangers send email in its name, which security settings does its website use, what software does it show, which registered names look like it, and when do the domain and its certificate run out. Answers come in plain English, with the records behind them.
+Free outside checks of a domain for AI assistants: can strangers send email in its name, which security settings does its website use, what software does it show, which registered names look like it, when do the domain and its certificate run out, and is its DNS protected. Answers come in plain English, with the records behind them.
 
 The server is hosted. Connect your client to:
 
@@ -8,7 +8,7 @@ The server is hosted. Connect your client to:
 https://zeisec.com/mcp
 ```
 
-It speaks Streamable HTTP and needs no API key or sign-in. All five tools are read-only. This repository holds the documentation, the directory metadata and a small stdio bridge for clients that only start local servers. The checks run at zeisec.com; their code is not in this repository.
+It speaks Streamable HTTP and needs no API key or sign-in. All six tools are read-only. This repository holds the documentation, the directory metadata and a small stdio bridge for clients that only start local servers. The checks run at zeisec.com; their code is not in this repository.
 
 REST API, OpenAPI file and setup for more clients: https://zeisec.com/developers/
 
@@ -23,6 +23,7 @@ Each tool takes one argument, `domain`, such as `example.com`.
 | `check_security_settings` | Are HTTPS, HSTS, Content-Security-Policy, framing, nosniff and cookie protections on? |
 | `find_lookalike_domains` | Which registered domains can people mistake for this one, and which of them receive email? |
 | `check_expiry_dates` | When do the domain registration and the website certificate run out? |
+| `check_dns_security` | Are the DNS answers signed (DNSSEC), who may give out certificates (CAA), and are the name servers sound? |
 
 The checks read public records or open the homepage once, like any visitor. They do not scan ports, guess hidden files or try passwords. They do not replace a penetration test, and a good result does not prove that a site is safe.
 
@@ -36,6 +37,7 @@ Ask your assistant in plain language:
 - "Which security headers are missing on example.com?"
 - "Are there registered domains that look like example.com?"
 - "When does the certificate of example.com expire?"
+- "Is DNSSEC set up correctly on example.com?"
 - "Review example.com and tell me what to fix first."
 
 ## Connect a client
